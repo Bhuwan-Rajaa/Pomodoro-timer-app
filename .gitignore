@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Web build
+www/
+
+# Android build artifacts
+android/build/
+android/app/build/
+android/.gradle/
+android/.idea/
+*.iml
+local.properties
+
+# OSX
+.DS_Store
+
+# Ignore all APKs by default, but allow the main one
+*.apk
+!Focus_app.apk
